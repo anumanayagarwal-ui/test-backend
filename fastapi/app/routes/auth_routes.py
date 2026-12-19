@@ -9,3 +9,7 @@ router = APIRouter()
 # Use the request schemas and database dependency with the matching controller.
 # Add GET /me with get_current_user, then pass current_user to its controller.
 
+@api_public.post("/register", status_code=201)
+async def register():
+    """Register a new user."""
+    pass   
